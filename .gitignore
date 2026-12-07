@@ -1,0 +1,18 @@
+# KiCad local/temporary files
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+_autosave-*
+*.bak
+\#auto_saved_files\#
+~*.lck
+
+# Generated reports / exports
+*.rpt
+*.net
+*.erc
+*.drc
+
+# Python
+__pycache__/
