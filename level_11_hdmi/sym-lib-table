@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Course") (type "KiCad") (uri "${KIPRJMOD}/../_lib/course.kicad_sym") (options "") (descr "Course symbols (Jetson module)"))
+)
